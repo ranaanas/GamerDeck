@@ -4,6 +4,11 @@
 
 Queue a podcast before a game, pause a lecture from the lock screen, or pick up an audiobook where you left off. Your PC plays the audio through its speakers or headset. Your phone is the remote.
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/ranaanas/GamerDeck/53a0d0f8d27e807d1a42dfcfe773881fae2626cf/windows-player.png"><img src="https://raw.githubusercontent.com/ranaanas/GamerDeck/53a0d0f8d27e807d1a42dfcfe773881fae2626cf/windows-player.png" width="71%" alt="GameDeck on Windows showing the current recording and queue"></a>
+  <a href="https://raw.githubusercontent.com/ranaanas/GamerDeck/53a0d0f8d27e807d1a42dfcfe773881fae2626cf/android-player.png"><img src="https://raw.githubusercontent.com/ranaanas/GamerDeck/53a0d0f8d27e807d1a42dfcfe773881fae2626cf/android-player.png" width="24.5%" alt="Paired Android remote with playback and volume controls"></a>
+</p>
+
 ## Download v0.10.19
 
 | App | Download | Requirements |
@@ -50,6 +55,25 @@ Keep your PC awake and GameDeck running. Local files work offline over a shared 
 - **Personalize each device.** Under **Settings → Appearance**, choose Simple or Advanced Mode and one of five themes. Both apps start in Simple Mode with Ember.
 
 GameDeck plays recordings you add or select. It does not subscribe to podcast feeds or automatically screen the content. Please choose beneficial material you have permission to use.
+
+## Screenshots
+
+Select any image to see it at full size. These captures use a demo library on Windows and the Android emulator.
+
+### Sound and appearance
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/ranaanas/GamerDeck/53a0d0f8d27e807d1a42dfcfe773881fae2626cf/windows-audio.png"><img src="https://raw.githubusercontent.com/ranaanas/GamerDeck/53a0d0f8d27e807d1a42dfcfe773881fae2626cf/windows-audio.png" width="71%" alt="Windows sound presets, volume normalization and visualizer settings in Lagoon"></a>
+  <a href="https://raw.githubusercontent.com/ranaanas/GamerDeck/53a0d0f8d27e807d1a42dfcfe773881fae2626cf/android-appearance.png"><img src="https://raw.githubusercontent.com/ranaanas/GamerDeck/53a0d0f8d27e807d1a42dfcfe773881fae2626cf/android-appearance.png" width="23.75%" alt="Android appearance settings with five themes and two interface modes"></a>
+</p>
+
+### Advanced Mode on Android
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/ranaanas/GamerDeck/53a0d0f8d27e807d1a42dfcfe773881fae2626cf/android-advanced.png"><img src="https://raw.githubusercontent.com/ranaanas/GamerDeck/53a0d0f8d27e807d1a42dfcfe773881fae2626cf/android-advanced.png" width="30%" alt="Advanced player with volume presets and playback controls"></a>
+  <a href="https://raw.githubusercontent.com/ranaanas/GamerDeck/53a0d0f8d27e807d1a42dfcfe773881fae2626cf/android-advanced-queue.png"><img src="https://raw.githubusercontent.com/ranaanas/GamerDeck/53a0d0f8d27e807d1a42dfcfe773881fae2626cf/android-advanced-queue.png" width="30%" alt="Queue controls for playing, moving and removing items"></a>
+  <a href="https://raw.githubusercontent.com/ranaanas/GamerDeck/53a0d0f8d27e807d1a42dfcfe773881fae2626cf/android-audio.png"><img src="https://raw.githubusercontent.com/ranaanas/GamerDeck/53a0d0f8d27e807d1a42dfcfe773881fae2626cf/android-audio.png" width="30%" alt="Five-band equalizer and audio presets"></a>
+</p>
 
 ## Connection and privacy
 
