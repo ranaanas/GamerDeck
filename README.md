@@ -1,3 +1,5 @@
+<a href="https://github.com/ranaanas/GamerDeck/releases/latest"><img src="https://raw.githubusercontent.com/ranaanas/GamerDeck/d85b8b940f28866fd529dee7c7a4e5c298863235/gamedeck-launch-wide.png" width="100%" alt="Download GameDeck for Windows and Android. Stay in the game and control PC audio from your phone."></a>
+
 # GameDeck
 
 **Listen on your Windows PC. Control playback from your Android phone.**
